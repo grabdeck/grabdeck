@@ -120,4 +120,4 @@ Grabdeck은 ViewMine의 새 이름입니다.
 
 ## 문의
 
-구매자 카톡방: https://open.kakao.com/o/ggcwWCHi · 이메일: skykstarfam@gmail.com
+구매자 카톡방: https://open.kakao.com/o/ggcwWCHi · 이메일: 4sfamtube@gmail.com

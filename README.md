@@ -7,7 +7,7 @@
 Paste channel or video URLs, set a minimum view count, and Grabdeck picks the matching videos and saves the files, a list (TSV) and caption transcripts. A Research tab with the YouTube Data API helps you find what to save.
 
 - Website & subscription: **[booupgajang.com](https://booupgajang.com)**
-- Support: **skykstarfam@gmail.com**
+- Support: **4sfamtube@gmail.com**
 
 ## Download
 

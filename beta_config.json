@@ -2,7 +2,7 @@
   "beta_enabled": true,
   "trial_days": 50,
   "min_app_version": "0.12.0",
-  "latest_app_version": "0.12.2",
+  "latest_app_version": "0.12.4",
   "license_api_url": "https://getgrabdeck.com",
   "subscribe_url": "https://getgrabdeck.com/subscribe",
   "subscribe_url_en": "https://getgrabdeck.com/subscribe",

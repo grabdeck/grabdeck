@@ -2,7 +2,7 @@
   "beta_enabled": true,
   "trial_days": 50,
   "min_app_version": "0.12.0",
-  "latest_app_version": "0.12.4",
+  "latest_app_version": "0.12.6",
   "license_api_url": "https://getgrabdeck.com",
   "subscribe_url": "https://getgrabdeck.com/subscribe",
   "subscribe_url_en": "https://getgrabdeck.com/subscribe",
@@ -174,5 +174,6 @@
     "pbkdf2:9aec6aa489617e800c6933cdb016adfbae3682f9026c3b89e3b7c1ea7ee7087d",
     "pbkdf2:0c45987e23325d33a60f5317cfc741cf3aace8280547bd168c3cb7eb8342c01d",
     "pbkdf2:abcdcc6bc38b8f6063fc583652f5b6149112afd3822b35a7d1d6ea52959d7393"
-  ]
+  ],
+  "free_trial_downloads": 20
 }

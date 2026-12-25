@@ -132,7 +132,7 @@
     },
     {
       "hash": "pbkdf2:131bb06a12b3ddb097f32d80f65c75ebc144b71b674fa7d287c6d90219fff623",
-      "expire_date": "2026-12-26",
+      "expire_date": "2027-01-25",
       "trial_days": 3650
     },
     "pbkdf2:38005e7d56789e961386faa0c48d92c588aeb3db17f8edeeca5654d17915d3c6",
